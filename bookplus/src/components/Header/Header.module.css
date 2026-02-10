@@ -1,0 +1,17 @@
+.navbar{
+    background-color:  rgb(255 255 255 / 0.95);
+}
+
+.nav-link{
+    color:  rgb(255 255 255 / 0.95);
+}
+a{
+    color:  var(--texto) !important;
+}
+.botao{
+    border-radius: 20px;
+    width: 150px;
+    text-align: center;
+    background-color:  var(--titulo) !important;
+    color: white;
+}
